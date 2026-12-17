@@ -94,7 +94,7 @@ const Top = () => {
         <div style={{ ...textStyle, top: "4%" }}>
           <p>笑顔をイメージしたデザインやクスッと笑えるようなアイデア性で</p>
         </div>
-        <video style={backgroundVideoStyle} autoPlay muted loop>
+        <video style={backgroundVideoStyle} autoPlay muted loop playsInline>
           <source src={desktopVideo} type="video/mp4" />
         </video>
         <div style={{ ...textStyle, bottom: "4%" }}>
