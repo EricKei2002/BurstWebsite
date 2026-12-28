@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { Box } from "@mui/material";
 import { motion } from "framer-motion";
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 import portfolioImage from '../../assets/images/S__71622688_0.jpg';
 import portfolioImage2 from '../../assets/images/S__71622690_0.jpg';
 import portfolioImage3 from '../../assets/images/S__71622691_0.jpg';
