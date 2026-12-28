@@ -67,11 +67,11 @@
     "braces": "^3.0.3",
     "browserslist": "^4.28.7",
     "compression": "^1.8.2",
-    "cross-spawn": "^7.0.6",
+    "cross-spawn": "^7.1.1",
     "domutils": "^4.1.0",
     "flatted": "^3.4.4",
     "form-data": "^3.0.5",
-    "http-proxy-middleware": "^2.0.9",
+    "http-proxy-middleware": "^2.0.12",
     "js-yaml": "^4.3.2",
     "launch-editor": "^2.14.2",
     "lodash": "^4.18.1",
@@ -96,8 +96,8 @@
     "svgo": "^2.8.4",
     "webpack-dev-middleware": "^7.4.5",
     "webpack-dev-server": "^5.2.5",
-    "websocket-driver": "^0.7.5",
-    "ws": "^8.21.0"
+    "websocket-driver": "^0.8.3",
+    "ws": "^8.23.0"
   },
   "resolutions": {
     "@babel/plugin-transform-modules-systemjs": "^7.29.8",
@@ -108,11 +108,11 @@
     "braces": "^3.0.3",
     "browserslist": "^4.28.7",
     "compression": "^1.8.2",
-    "cross-spawn": "^7.0.6",
+    "cross-spawn": "^7.1.1",
     "domutils": "^4.1.0",
     "flatted": "^3.4.4",
     "form-data": "^3.0.5",
-    "http-proxy-middleware": "^2.0.9",
+    "http-proxy-middleware": "^2.0.12",
     "js-yaml": "^4.3.2",
     "launch-editor": "^2.14.2",
     "lodash": "^4.18.1",
@@ -133,7 +133,7 @@
     "svgo": "^2.8.4",
     "webpack-dev-middleware": "^7.4.5",
     "webpack-dev-server": "^5.2.5",
-    "websocket-driver": "^0.7.5",
-    "ws": "^8.21.0"
+    "websocket-driver": "^0.8.3",
+    "ws": "^8.23.0"
   }
 }
